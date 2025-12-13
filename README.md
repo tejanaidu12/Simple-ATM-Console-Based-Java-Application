@@ -49,7 +49,7 @@ Array/List-based storage for transaction history
 **How to Run**
 
 Clone the repository:
-git clone https://github.com/tejanaidu12/Simple-ATM-Console-Based-Java-Application
+git clone https://github.com/tejagolla16/Simple-ATM-Console-Based-Java-Application
 .git
 Open the project in your Java IDE (Eclipse/IntelliJ/VS Code).
 Run the Main.java file.
